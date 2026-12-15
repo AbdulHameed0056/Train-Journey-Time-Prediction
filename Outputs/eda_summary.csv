@@ -1,0 +1,11 @@
+Metric,Value
+Total Trains,11113
+Total Routes,4881
+Total Stations,8147
+Average Distance (km),348.67
+Average Duration (minutes),433.97
+Average Number of Stops,14.74
+Busiest Station,CST-MUMBAI
+Maximum Station Traffic,1027
+Distance-Duration Correlation,0.982
+Stops-Duration Correlation,0.544

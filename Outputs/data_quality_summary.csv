@@ -1,0 +1,13 @@
+Column,Data_Type,Missing_Values,Unique_Values
+SN,int64,0,118
+Train_No,int64,0,11113
+Station_Code,str,0,8147
+1A,int64,0,3097
+2A,int64,0,3097
+3A,int64,0,3097
+SL,int64,0,3100
+Station_Name,str,0,8099
+Route_Number,int64,0,1
+Arrival_time,str,0,1440
+Departure_Time,str,0,1440
+Distance,int64,0,3097
